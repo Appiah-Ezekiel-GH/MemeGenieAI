@@ -1,0 +1,9 @@
+{
+  "name": "MemeGenie AI",
+  "short_name": "MemeGenie",
+  "description": "Native-quality AI meme comment generator for Android & iOS.",
+  "requestFramePermissions": [
+    "camera",
+    "display-capture"
+  ]
+}

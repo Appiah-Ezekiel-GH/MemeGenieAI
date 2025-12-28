@@ -1,0 +1,41 @@
+
+{
+  "name": "MemeGenie AI: Savage Roaster",
+  "short_name": "MemeGenie",
+  "description": "AI-powered meme roasts and social media comments.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/fluency/512/genie-lamp.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://img.icons8.com/fluency/192/genie-lamp.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "shortcuts": [
+    {
+      "name": "New Roast",
+      "short_name": "Roast",
+      "url": "/?tab=create",
+      "icons": [{ "src": "https://img.icons8.com/fluency/96/magic-wand.png", "sizes": "96x96" }]
+    }
+  ]
+}
